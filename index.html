@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BOLIVIAMODA — Moda, Ropa y Calzado en Bolivia</title>
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS v3 CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            editorialBg: "#FAFAFA",
+            surface: "#FFFFFF",
+            ink: "#111827",
+            muted: "#4B5563",
+            terracotta: "#C2593F",
+            terracottaDark: "#9E432C",
+            coral: "#E11D48",
+            borderSoft: "#E5E7EB"
+          },
+          fontFamily: {
+            serif: ["'Playfair Display'", "Georgia", "serif"],
+            sans: ["'Plus Jakarta Sans'", "system-ui", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <!-- Estilos personalizados -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-editorialBg text-ink font-sans antialiased min-h-screen flex flex-col">
+  <!-- Barra superior -->
+  <header class="sticky top-0 z-30 bg-surface/95 backdrop-blur border-b border-borderSoft">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3 sm:gap-4">
+      <a href="#top" class="flex items-baseline gap-2 shrink-0">
+        <span class="font-serif text-xl sm:text-[26px] font-bold tracking-tight text-ink">
+          BOLIVIAMODA
+        </span>
+        <span class="hidden lg:inline-block text-[11px] font-semibold uppercase tracking-widest text-terracotta bg-terracotta/10 px-2 py-0.5 rounded">
+          Bolivia · Bs.
+        </span>
+      </a>
+
+      <!-- Buscador en tiempo real -->
+      <div class="flex-1 max-w-md relative">
+        <i
+          data-lucide="search"
+          class="w-4 h-4 text-muted absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"
+        ></i>
+        <input
+          id="inputBuscador"
+          type="search"
+          maxlength="100"
+          placeholder="Buscar prenda, calzado o estilo..."
+          aria-label="Buscar productos"
+          class="w-full pl-9 pr-8 py-2 text-sm bg-editorialBg border border-borderSoft rounded-lg text-ink placeholder:text-muted focus:outline-none focus:border-terracotta focus:bg-surface transition"
+        />
+        <button
+          id="btnLimpiarBusqueda"
+          type="button"
+          title="Limpiar búsqueda"
+          aria-label="Limpiar búsqueda"
+          class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-muted hover:text-ink"
+        >
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <button
+        id="btnAbrirCarritoHeader"
+        type="button"
+        class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border border-borderSoft bg-surface hover:border-terracotta text-sm font-medium text-ink transition shrink-0"
+        aria-label="Abrir carrito de compras"
+      >
+        <i data-lucide="shopping-bag" class="w-4 h-4 text-terracotta"></i>
+        <span class="hidden sm:inline">Carrito</span>
+        <span
+          id="contadorCarritoHeader"
+          class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 text-xs font-bold rounded-full bg-ink text-white tabular-nums"
+        >
+          0
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Contenido principal -->
+  <main id="top" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <!-- Encabezado editorial del catálogo -->
+    <section class="mb-6 flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-borderSoft pb-6">
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-[0.18em] text-terracotta mb-1.5">
+          Colección Nacional · Precios en Bolivianos
+        </p>
+        <h1 class="font-serif text-3xl sm:text-4xl font-semibold text-ink">
+          Catálogo de Ropa y Calzado
+        </h1>
+        <p class="text-sm text-muted mt-1.5 max-w-2xl">
+          Explora por categoría, subcategoría, rango de precio en Bs. y disponibilidad en todo Bolivia.
+        </p>
+      </div>
+
+      <div class="text-sm text-muted tabular-nums">
+        Mostrando <span id="totalProductosVisibles" class="font-semibold text-ink">0</span> productos
+      </div>
+    </section>
+
+    <!-- Barra de categorías, subcategorías y filtros combinables -->
+    <section
+      aria-label="Filtros del catálogo"
+      class="bg-surface border border-borderSoft rounded-2xl p-4 sm:p-5 mb-8 space-y-4"
+    >
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div id="contenedorCategorias" class="flex flex-wrap items-center gap-2" role="group" aria-label="Categorías principales"></div>
+
+        <button
+          id="btnLimpiarFiltros"
+          type="button"
+          class="inline-flex items-center gap-1.5 text-xs font-semibold text-terracotta hover:text-terracottaDark px-2.5 py-1.5 rounded-lg hover:bg-terracotta/5 transition"
+        >
+          <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+          Limpiar filtros
+        </button>
+      </div>
+
+      <div class="pt-3 border-t border-borderSoft">
+        <p class="text-[11px] font-semibold uppercase tracking-wider text-muted mb-2">
+          Subcategorías
+        </p>
+        <div id="contenedorSubcategorias" class="flex flex-wrap items-center gap-2" role="group" aria-label="Subcategorías"></div>
+      </div>
+
+      <div class="pt-3 border-t border-borderSoft grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 items-end">
+        <div>
+          <label for="filtroPrecioMin" class="block text-xs font-medium text-ink mb-1">
+            Precio mínimo (Bs.)
+          </label>
+          <input
+            id="filtroPrecioMin"
+            type="number"
+            min="0"
+            step="5"
+            placeholder="Ej. 80"
+            class="w-full px-3 py-2 text-sm bg-editorialBg border border-borderSoft rounded-lg text-ink tabular-nums focus:outline-none focus:border-terracotta focus:bg-surface"
+          />
+        </div>
+
+        <div>
+          <label for="filtroPrecioMax" class="block text-xs font-medium text-ink mb-1">
+            Precio máximo (Bs.)
+          </label>
+          <input
+            id="filtroPrecioMax"
+            type="number"
+            min="0"
+            step="5"
+            placeholder="Ej. 400"
+            class="w-full px-3 py-2 text-sm bg-editorialBg border border-borderSoft rounded-lg text-ink tabular-nums focus:outline-none focus:border-terracotta focus:bg-surface"
+          />
+        </div>
+
+        <div class="flex items-center h-[38px]">
+          <label class="inline-flex items-center gap-2.5 cursor-pointer select-none text-sm text-ink">
+            <input
+              id="filtroSoloDisponibles"
+              type="checkbox"
+              class="w-4 h-4 rounded border-borderSoft text-terracotta focus:ring-terracotta"
+            />
+            <span>Solo productos con stock disponible</span>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- Estado de carga / error -->
+    <div id="estadoCatalogo" class="hidden mb-6"></div>
+
+    <!-- Grilla de productos -->
+    <section
+      id="grillaProductos"
+      aria-label="Listado de productos"
+      class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"
+    ></section>
+  </main>
+
+  <!-- Modal de detalle del producto -->
+  <div
+    id="modalProducto"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-ink/60 backdrop-blur-[2px]"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalProductoTitulo"
+  >
+    <div
+      id="modalProductoContenido"
+      class="bg-surface border border-borderSoft rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl relative"
+    ></div>
+  </div>
+
+  <!-- Panel deslizante de Carrito -->
+  <aside
+    id="drawerCarrito"
+    class="fixed inset-0 z-40 hidden justify-end bg-ink/50 backdrop-blur-[1px]"
+    aria-label="Carrito de compras"
+    role="dialog"
+    aria-modal="true"
+  >
+    <div
+      id="drawerCarritoContenido"
+      class="bg-surface w-full max-w-md h-full flex flex-col justify-between border-l border-borderSoft shadow-2xl"
+    ></div>
+  </aside>
+
+  <!-- Modal de Checkout y Comprobante Bolivia -->
+  <div
+    id="modalCheckout"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-ink/60 backdrop-blur-[2px]"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalCheckoutTitulo"
+  >
+    <div
+      id="modalCheckoutContenido"
+      class="bg-surface border border-borderSoft rounded-2xl max-w-2xl w-full max-h-[92vh] overflow-y-auto p-6 shadow-2xl"
+    ></div>
+  </div>
+
+  <!-- Pie de página -->
+  <footer class="bg-surface border-t border-borderSoft mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-muted">
+      <p><span class="font-serif font-semibold text-ink">BOLIVIAMODA</span> — Tienda de ropa y calzado para Bolivia.</p>
+      <p>Moneda oficial de la tienda: Bolivianos (<strong class="text-ink">Bs.</strong>)</p>
+    </div>
+  </footer>
+
+  <!-- Punto de entrada ES6 -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
