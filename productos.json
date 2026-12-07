@@ -1,0 +1,745 @@
+[
+  {
+    "id": "BM-001",
+    "nombre": "Casaca Térmica Altiplano",
+    "categoria": "Hombre",
+    "subcategoria": "Abrigos",
+    "precioBs": 380,
+    "descuentoPorcentaje": 15,
+    "colores": [
+      {
+        "nombre": "Negro Carbón",
+        "hex": "#1F2937"
+      },
+      {
+        "nombre": "Terracota",
+        "hex": "#C2593F"
+      }
+    ],
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stockPorVariante": {
+      "Negro Carbón|S": 4,
+      "Negro Carbón|M": 6,
+      "Negro Carbón|L": 5,
+      "Negro Carbón|XL": 2,
+      "Terracota|S": 3,
+      "Terracota|M": 5,
+      "Terracota|L": 3,
+      "Terracota|XL": 0
+    },
+    "stockTotal": 29,
+    "descripcion": "Casaca cortavientos con interior térmico ligero, pensada para bajas temperaturas en La Paz, Oruro o Potosí.",
+    "imagenUrl": "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80",
+    "etiqueta": "15% OFF"
+  },
+  {
+    "id": "BM-002",
+    "nombre": "Pantalón Chino Urbano Clásico",
+    "categoria": "Hombre",
+    "subcategoria": "Pantalones",
+    "precioBs": 210,
+    "descuentoPorcentaje": 0,
+    "colores": [
+      {
+        "nombre": "Arena",
+        "hex": "#D6C3A5"
+      },
+      {
+        "nombre": "Azul Marino",
+        "hex": "#1E3A5F"
+      }
+    ],
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stockPorVariante": {
+      "Arena|S": 5,
+      "Arena|M": 8,
+      "Arena|L": 6,
+      "Arena|XL": 3,
+      "Azul Marino|S": 4,
+      "Azul Marino|M": 7,
+      "Azul Marino|L": 5,
+      "Azul Marino|XL": 2
+    },
+    "stockTotal": 40,
+    "descripcion": "Corte recto y tejido de algodón con ligera elasticidad para comodidad diaria en oficina o salidas casuales.",
+    "imagenUrl": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=800&q=80",
+    "etiqueta": "Nuevo"
+  },
+  {
+    "id": "BM-003",
+    "nombre": "Camisa Oxford de Algodón",
+    "categoria": "Hombre",
+    "subcategoria": "Poleras y Camisas",
+    "precioBs": 165,
+    "descuentoPorcentaje": 10,
+    "colores": [
+      {
+        "nombre": "Blanco Humo",
+        "hex": "#F8FAFC"
+      },
+      {
+        "nombre": "Celeste Bruma",
+        "hex": "#93C5FD"
+      }
+    ],
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stockPorVariante": {
+      "Blanco Humo|S": 6,
+      "Blanco Humo|M": 9,
+      "Blanco Humo|L": 4,
+      "Blanco Humo|XL": 2,
+      "Celeste Bruma|S": 3,
+      "Celeste Bruma|M": 5,
+      "Celeste Bruma|L": 4,
+      "Celeste Bruma|XL": 0
+    },
+    "stockTotal": 33,
+    "descripcion": "Camisa de manga larga con cuello estructurado y tacto suave, versátil para reuniones o eventos.",
+    "imagenUrl": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=80",
+    "etiqueta": "10% OFF"
+  },
+  {
+    "id": "BM-004",
+    "nombre": "Zapatilla Cuero Caminata Sur",
+    "categoria": "Hombre",
+    "subcategoria": "Calzado",
+    "precioBs": 340,
+    "descuentoPorcentaje": 20,
+    "colores": [
+      {
+        "nombre": "Cuero Cognac",
+        "hex": "#9A5B32"
+      },
+      {
+        "nombre": "Negro Mate",
+        "hex": "#18181B"
+      }
+    ],
+    "tallas": [
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "stockPorVariante": {
+      "Cuero Cognac|39": 2,
+      "Cuero Cognac|40": 4,
+      "Cuero Cognac|41": 5,
+      "Cuero Cognac|42": 3,
+      "Cuero Cognac|43": 1,
+      "Negro Mate|39": 3,
+      "Negro Mate|40": 2,
+      "Negro Mate|41": 4,
+      "Negro Mate|42": 2,
+      "Negro Mate|43": 0
+    },
+    "stockTotal": 26,
+    "descripcion": "Calzado de suela antideslizante y plantilla acolchada con excelente agarre para ciudad y escapadas.",
+    "imagenUrl": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=800&q=80",
+    "etiqueta": "20% OFF"
+  },
+  {
+    "id": "BM-005",
+    "nombre": "Cinturón Cuero Hebilla Cepillada",
+    "categoria": "Hombre",
+    "subcategoria": "Accesorios",
+    "precioBs": 110,
+    "descuentoPorcentaje": 0,
+    "colores": [
+      {
+        "nombre": "Café Oscuro",
+        "hex": "#4A2C18"
+      },
+      {
+        "nombre": "Negro",
+        "hex": "#111827"
+      }
+    ],
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stockPorVariante": {
+      "Café Oscuro|S": 5,
+      "Café Oscuro|M": 7,
+      "Café Oscuro|L": 6,
+      "Café Oscuro|XL": 4,
+      "Negro|S": 4,
+      "Negro|M": 6,
+      "Negro|L": 5,
+      "Negro|XL": 2
+    },
+    "stockTotal": 39,
+    "descripcion": "Correa de cuero vacuno de ancho estándar con hebilla metálica cepillada resistente al uso diario.",
+    "imagenUrl": "https://images.unsplash.com/photo-1624222247344-550fb60583dc?auto=format&fit=crop&w=800&q=80",
+    "etiqueta": null
+  },
+  {
+    "id": "BM-006",
+    "nombre": "Polera Algodón Pima Cuello Redondo",
+    "categoria": "Hombre",
+    "subcategoria": "Poleras y Camisas",
+    "precioBs": 95,
+    "descuentoPorcentaje": 0,
+    "colores": [
+      {
+        "nombre": "Gris Piedra",
+        "hex": "#9CA3AF"
+      },
+      {
+        "nombre": "Verde Oliva",
+        "hex": "#4D5D3A"
+      }
+    ],
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stockPorVariante": {
+      "Gris Piedra|S": 8,
+      "Gris Piedra|M": 10,
+      "Gris Piedra|L": 7,
+      "Gris Piedra|XL": 4,
+      "Verde Oliva|S": 6,
+      "Verde Oliva|M": 8,
+      "Verde Oliva|L": 5,
+      "Verde Oliva|XL": 3
+    },
+    "stockTotal": 53,
+    "descripcion": "Prenda básica transpirable de algodón peinado que conserva su forma lavada tras lavada.",
+    "imagenUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80",
+    "etiqueta": "Esencial"
+  },
+  {
+    "id": "BM-007",
+    "nombre": "Abrigo Paño Entallado Illimani",
+    "categoria": "Mujer",
+    "subcategoria": "Abrigos",
+    "precioBs": 460,
+    "descuentoPorcentaje": 20,
+    "colores": [
+      {
+        "nombre": "Camel",
+        "hex": "#C59B6D"
+      },
+      {
+        "nombre": "Borgoña",
+        "hex": "#7F1D1D"
+      }
+    ],
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stockPorVariante": {
+      "Camel|S": 3,
+      "Camel|M": 5,
+      "Camel|L": 4,
+      "Camel|XL": 1,
+      "Borgoña|S": 2,
+      "Borgoña|M": 4,
+      "Borgoña|L": 2,
+      "Borgoña|XL": 0
+    },
+    "stockTotal": 21,
+    "descripcion": "Abrigo estructurado de silueta limpia con solapa clásica y forro satinado, ideal para días frescos.",
+    "imagenUrl": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=800&q=80",
+    "etiqueta": "20% OFF"
+  },
+  {
+    "id": "BM-008",
+    "nombre": "Pantalón Palazzo Fluido",
+    "categoria": "Mujer",
+    "subcategoria": "Pantalones",
+    "precioBs": 225,
+    "descuentoPorcentaje": 10,
+    "colores": [
+      {
+        "nombre": "Marfil",
+        "hex": "#F5F2EB"
+      },
+      {
+        "nombre": "Negro",
+        "hex": "#111827"
+      }
+    ],
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stockPorVariante": {
+      "Marfil|S": 4,
+      "Marfil|M": 6,
+      "Marfil|L": 5,
+      "Marfil|XL": 2,
+      "Negro|S": 5,
+      "Negro|M": 7,
+      "Negro|L": 4,
+      "Negro|XL": 3
+    },
+    "stockTotal": 35,
+    "descripcion": "Pantalón de tiro medio-alto con caída fluida que estiliza y aporta frescura en climas templados y cálidos.",
+    "imagenUrl": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=800&q=80",
+    "etiqueta": "10% OFF"
+  },
+  {
+    "id": "BM-009",
+    "nombre": "Blusa Lino Manga Globo",
+    "categoria": "Mujer",
+    "subcategoria": "Poleras y Camisas",
+    "precioBs": 175,
+    "descuentoPorcentaje": 0,
+    "colores": [
+      {
+        "nombre": "Terracota Suave",
+        "hex": "#D97757"
+      },
+      {
+        "nombre": "Blanco Natural",
+        "hex": "#FAF9F6"
+      }
+    ],
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stockPorVariante": {
+      "Terracota Suave|S": 5,
+      "Terracota Suave|M": 7,
+      "Terracota Suave|L": 3,
+      "Terracota Suave|XL": 2,
+      "Blanco Natural|S": 6,
+      "Blanco Natural|M": 8,
+      "Blanco Natural|L": 5,
+      "Blanco Natural|XL": 2
+    },
+    "stockTotal": 38,
+    "descripcion": "Blusa liviana con mangas sutilmente abullonadas, perfecta para combinar con faldas o pantalones de vestir.",
+    "imagenUrl": "https://images.unsplash.com/photo-1564257631407-4deb25f9c8e7?auto=format&fit=crop&w=800&q=80",
+    "etiqueta": "Nuevo"
+  },
+  {
+    "id": "BM-010",
+    "nombre": "Vestido Midi Cruce Tarija",
+    "categoria": "Mujer",
+    "subcategoria": "Vestidos",
+    "precioBs": 290,
+    "descuentoPorcentaje": 15,
+    "colores": [
+      {
+        "nombre": "Esmeralda",
+        "hex": "#1F5A4A"
+      },
+      {
+        "nombre": "Coral",
+        "hex": "#E11D48"
+      }
+    ],
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stockPorVariante": {
+      "Esmeralda|S": 3,
+      "Esmeralda|M": 6,
+      "Esmeralda|L": 4,
+      "Esmeralda|XL": 1,
+      "Coral|S": 2,
+      "Coral|M": 4,
+      "Coral|L": 3,
+      "Coral|XL": 0
+    },
+    "stockTotal": 23,
+    "descripcion": "Vestido de largo midi con lazo ajustable en cintura y movimiento natural, ideal para tardes soleadas y eventos.",
+    "imagenUrl": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=800&q=80",
+    "etiqueta": "15% OFF"
+  },
+  {
+    "id": "BM-011",
+    "nombre": "Bota Chelsea Cuero Suave",
+    "categoria": "Mujer",
+    "subcategoria": "Calzado",
+    "precioBs": 360,
+    "descuentoPorcentaje": 0,
+    "colores": [
+      {
+        "nombre": "Negro",
+        "hex": "#111827"
+      },
+      {
+        "nombre": "Tabaco",
+        "hex": "#6E472B"
+      }
+    ],
+    "tallas": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stockPorVariante": {
+      "Negro|36": 3,
+      "Negro|37": 5,
+      "Negro|38": 6,
+      "Negro|39": 4,
+      "Negro|40": 2,
+      "Tabaco|36": 2,
+      "Tabaco|37": 4,
+      "Tabaco|38": 3,
+      "Tabaco|39": 2,
+      "Tabaco|40": 1
+    },
+    "stockTotal": 32,
+    "descripcion": "Bota botín con elásticos laterales y suela de tracción firme para uso cotidiano cómodo y elegante.",
+    "imagenUrl": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=800&q=80",
+    "etiqueta": null
+  },
+  {
+    "id": "BM-012",
+    "nombre": "Cartera Bandolera Estructurada",
+    "categoria": "Mujer",
+    "subcategoria": "Accesorios",
+    "precioBs": 195,
+    "descuentoPorcentaje": 10,
+    "colores": [
+      {
+        "nombre": "Canela",
+        "hex": "#B45309"
+      },
+      {
+        "nombre": "Negro",
+        "hex": "#111827"
+      }
+    ],
+    "tallas": [
+      "S",
+      "M"
+    ],
+    "stockPorVariante": {
+      "Canela|S": 4,
+      "Canela|M": 6,
+      "Negro|S": 5,
+      "Negro|M": 5
+    },
+    "stockTotal": 20,
+    "descripcion": "Bandolera compacta con compartimento principal con cierre, bolsillo interior y correa regulable.",
+    "imagenUrl": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80",
+    "etiqueta": "10% OFF"
+  },
+  {
+    "id": "BM-013",
+    "nombre": "Vestido Estampado Jardín Cruceño",
+    "categoria": "Mujer",
+    "subcategoria": "Vestidos",
+    "precioBs": 250,
+    "descuentoPorcentaje": 0,
+    "colores": [
+      {
+        "nombre": "Mostaza",
+        "hex": "#D97706"
+      },
+      {
+        "nombre": "Azul Cobalto",
+        "hex": "#1D4ED8"
+      }
+    ],
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stockPorVariante": {
+      "Mostaza|S": 3,
+      "Mostaza|M": 5,
+      "Mostaza|L": 4,
+      "Mostaza|XL": 2,
+      "Azul Cobalto|S": 2,
+      "Azul Cobalto|M": 4,
+      "Azul Cobalto|L": 3,
+      "Azul Cobalto|XL": 1
+    },
+    "stockTotal": 24,
+    "descripcion": "Diseño fresco de tela ligera y respirable, pensado para climas cálidos y jornadas prolongadas.",
+    "imagenUrl": "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=800&q=80",
+    "etiqueta": "Nuevo"
+  },
+  {
+    "id": "BM-014",
+    "nombre": "Chaqueta Polar Infantil Valle",
+    "categoria": "Niños",
+    "subcategoria": "Abrigos",
+    "precioBs": 180,
+    "descuentoPorcentaje": 15,
+    "colores": [
+      {
+        "nombre": "Rojo Coral",
+        "hex": "#E11D48"
+      },
+      {
+        "nombre": "Azul Marino",
+        "hex": "#1E3A5F"
+      }
+    ],
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stockPorVariante": {
+      "Rojo Coral|S": 5,
+      "Rojo Coral|M": 6,
+      "Rojo Coral|L": 4,
+      "Rojo Coral|XL": 3,
+      "Azul Marino|S": 4,
+      "Azul Marino|M": 5,
+      "Azul Marino|L": 4,
+      "Azul Marino|XL": 2
+    },
+    "stockTotal": 33,
+    "descripcion": "Abrigo polar suave y liviano con cierre frontal fácil de usar para acompañar el juego y las clases.",
+    "imagenUrl": "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=800&q=80",
+    "etiqueta": "15% OFF"
+  },
+  {
+    "id": "BM-015",
+    "nombre": "Jogger Algodón Flex Infantil",
+    "categoria": "Niños",
+    "subcategoria": "Pantalones",
+    "precioBs": 125,
+    "descuentoPorcentaje": 0,
+    "colores": [
+      {
+        "nombre": "Gris Melange",
+        "hex": "#6B7280"
+      },
+      {
+        "nombre": "Verde Bosque",
+        "hex": "#166534"
+      }
+    ],
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stockPorVariante": {
+      "Gris Melange|S": 6,
+      "Gris Melange|M": 7,
+      "Gris Melange|L": 5,
+      "Gris Melange|XL": 3,
+      "Verde Bosque|S": 4,
+      "Verde Bosque|M": 5,
+      "Verde Bosque|L": 3,
+      "Verde Bosque|XL": 2
+    },
+    "stockTotal": 35,
+    "descripcion": "Pantalón jogger de cintura elástica con puños cómodos y costuras reforzadas para movimiento libre.",
+    "imagenUrl": "https://images.unsplash.com/photo-1503944583220-79d8926ad5e2?auto=format&fit=crop&w=800&q=80",
+    "etiqueta": null
+  },
+  {
+    "id": "BM-016",
+    "nombre": "Polera Estampada Sol y Montaña",
+    "categoria": "Niños",
+    "subcategoria": "Poleras y Camisas",
+    "precioBs": 85,
+    "descuentoPorcentaje": 10,
+    "colores": [
+      {
+        "nombre": "Amarillo Ocre",
+        "hex": "#EAB308"
+      },
+      {
+        "nombre": "Blanco",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stockPorVariante": {
+      "Amarillo Ocre|S": 6,
+      "Amarillo Ocre|M": 8,
+      "Amarillo Ocre|L": 5,
+      "Amarillo Ocre|XL": 3,
+      "Blanco|S": 7,
+      "Blanco|M": 7,
+      "Blanco|L": 4,
+      "Blanco|XL": 2
+    },
+    "stockTotal": 42,
+    "descripcion": "Polera de algodón suave con estampado alegre y resistente, ideal para el uso diario infantil.",
+    "imagenUrl": "https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?auto=format&fit=crop&w=800&q=80",
+    "etiqueta": "10% OFF"
+  },
+  {
+    "id": "BM-017",
+    "nombre": "Vestido Infantil Bordado Floral",
+    "categoria": "Niños",
+    "subcategoria": "Vestidos",
+    "precioBs": 160,
+    "descuentoPorcentaje": 0,
+    "colores": [
+      {
+        "nombre": "Rosa Palo",
+        "hex": "#F472B6"
+      },
+      {
+        "nombre": "Celeste",
+        "hex": "#7DD3FC"
+      }
+    ],
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stockPorVariante": {
+      "Rosa Palo|S": 4,
+      "Rosa Palo|M": 5,
+      "Rosa Palo|L": 3,
+      "Rosa Palo|XL": 2,
+      "Celeste|S": 3,
+      "Celeste|M": 4,
+      "Celeste|L": 2,
+      "Celeste|XL": 1
+    },
+    "stockTotal": 24,
+    "descripcion": "Vestido cómodo de caída suave con detalle bordado delicado para celebraciones familiares y paseos.",
+    "imagenUrl": "https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?auto=format&fit=crop&w=800&q=80",
+    "etiqueta": "Nuevo"
+  },
+  {
+    "id": "BM-018",
+    "nombre": "Zapatilla Deportiva Ligera Junior",
+    "categoria": "Niños",
+    "subcategoria": "Calzado",
+    "precioBs": 215,
+    "descuentoPorcentaje": 20,
+    "colores": [
+      {
+        "nombre": "Azul Eléctrico",
+        "hex": "#2563EB"
+      },
+      {
+        "nombre": "Gris Oscuro",
+        "hex": "#374151"
+      }
+    ],
+    "tallas": [
+      "36",
+      "37",
+      "38"
+    ],
+    "stockPorVariante": {
+      "Azul Eléctrico|36": 4,
+      "Azul Eléctrico|37": 5,
+      "Azul Eléctrico|38": 3,
+      "Gris Oscuro|36": 3,
+      "Gris Oscuro|37": 4,
+      "Gris Oscuro|38": 2
+    },
+    "stockTotal": 21,
+    "descripcion": "Calzado infantil ligero con suela flexible y plantilla respirable para deportes escolares y recreo.",
+    "imagenUrl": "https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=800&q=80",
+    "etiqueta": "20% OFF"
+  },
+  {
+    "id": "BM-019",
+    "nombre": "Gorra Tejida y Visera Casual",
+    "categoria": "Niños",
+    "subcategoria": "Accesorios",
+    "precioBs": 75,
+    "descuentoPorcentaje": 0,
+    "colores": [
+      {
+        "nombre": "Terracota",
+        "hex": "#C2593F"
+      },
+      {
+        "nombre": "Crema",
+        "hex": "#FEF3C7"
+      }
+    ],
+    "tallas": [
+      "S",
+      "M"
+    ],
+    "stockPorVariante": {
+      "Terracota|S": 6,
+      "Terracota|M": 7,
+      "Crema|S": 5,
+      "Crema|M": 6
+    },
+    "stockTotal": 24,
+    "descripcion": "Gorra regulable de tejido cómodo que protege del sol en actividades al aire libre.",
+    "imagenUrl": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=800&q=80",
+    "etiqueta": null
+  },
+  {
+    "id": "BM-020",
+    "nombre": "Casaca Denim Clásica Sin Stock",
+    "categoria": "Hombre",
+    "subcategoria": "Abrigos",
+    "precioBs": 295,
+    "descuentoPorcentaje": 10,
+    "colores": [
+      {
+        "nombre": "Índigo Lavado",
+        "hex": "#1E40AF"
+      }
+    ],
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stockPorVariante": {
+      "Índigo Lavado|S": 0,
+      "Índigo Lavado|M": 0,
+      "Índigo Lavado|L": 0,
+      "Índigo Lavado|XL": 0
+    },
+    "stockTotal": 0,
+    "descripcion": "Chaqueta de mezclilla clásica con costuras contrastantes; actualmente agotada en todas las tallas.",
+    "imagenUrl": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?auto=format&fit=crop&w=800&q=80",
+    "etiqueta": "Agotado"
+  }
+]
